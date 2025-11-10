@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">/* =============================================
+   HOJA DE ESTILO PROFESIONAL - VENTANA COMPLETA
+   =============================================
+*/
+
+/* 1. VENTANA PRINCIPAL Y ÁREA DE CONTENIDO
+   -------------------------------------------- */
+
+/* Fondo general de la ventana (el &quot;marco&quot;) */
+QMainWindow {
+    background-color: #f0f0f0;
+    font-family: &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, &quot;Arial&quot;, sans-serif;
+    font-size: 10pt;
+}
+
+/* El widget central (donde va tu contenido) */
+QWidget#centralwidget {
+    background-color: #ffffff; /* Fondo blanco para el contenido */
+}
+
+
+/* 2. BARRAS DE MENÚ Y ESTADO
+   -------------------------------------------- */
+
+/* QMenuBar - La barra superior principal */
+QMenuBar {
+    background-color: #f0f0f0; /* Coincide con el marco */
+    color: #333333;
+    border-bottom: 1px solid #e0e0e0;
+    padding: 2px;
+}
+QMenuBar::item {
+    background-color: transparent;
+    padding: 6px 10px;
+    margin: 2px;
+    border-radius: 4px;
+}
+QMenuBar::item:hover {
+    background-color: #e5e5e0;
+}
+QMenuBar::item:pressed {
+    background-color: #0078d4;
+    color: #ffffff;
+}
+
+/* QStatusBar - La barra de estado inferior */
+QStatusBar {
+    background-color: #f0f0f0; /* Coincide con el marco */
+    color: #555555;
+    border-top: 1px solid #e0e0e0;
+    padding: 4px 8px;
+}
+QStatusBar QLabel {
+    background-color: transparent;
+    color: #555555;
+}
+
+
+/* 3. MENÚS DESPLEGABLES Y ACCIONES
+   -------------------------------------------- */
+
+/* QMenu - El contenedor del menú desplegable */
+QMenu {
+    background-color: #ffffff; /* Fondo blanco (como el contenido) */
+    color: #333333;
+    border: 1px solid #e0e0e0;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+/* QAction (Items dentro del QMenu) */
+QMenu::item {
+    padding: 8px 25px;
+    margin: 2px 4px;
+    border-radius: 4px;
+}
+QMenu::item:selected {
+    background-color: #0078d4;
+    color: #ffffff;
+}
+QMenu::item:disabled {
+    color: #b0b0b0;
+    background-color: transparent;
+}
+QMenu::separator {
+    height: 1px;
+    background-color: #e5e5e5;
+    margin: 5px 0px;
+}
+
+
+/* 4. WIDGETS COMUNES (Para el CentralWidget)
+   -------------------------------------------- */
+
+/* Etiquetas */
+QLabel {
+    color: #333333;
+    background-color: transparent; /* Hereda el fondo blanco */
+}
+
+/* Botones */
+QPushButton {
+    background-color: #0078d4;
+    color: #ffffff;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    font-weight: bold;
+}
+QPushButton:hover {
+    background-color: #005a9e; /* Azul más oscuro */
+}
+QPushButton:pressed {
+    background-color: #004578; /* Azul aún más oscuro */
+}
+QPushButton:disabled {
+    background-color: #c0c0c0;
+    color: #808080;
+}
+
+/* Campos de texto (una línea) */
+QLineEdit {
+    background-color: #ffffff;
+    color: #333333;
+    border: 1px solid #dcdcdc; /* Borde gris sutil */
+    border-radius: 4px;
+    padding: 6px;
+}
+QLineEdit:focus {
+    border: 1px solid #0078d4; /* Borde de acento al seleccionar */
+}
+QLineEdit:disabled {
+    background-color: #f5f5f5;
+    color: #808080;
+}
+
+/* Áreas de texto (multilínea) */
+QTextEdit, QPlainTextEdit {
+    background-color: #ffffff;
+    color: #333333;
+    border: 1px solid #dcdcdc;
+    border-radius: 4px;
+    padding: 6px;
+}
+QTextEdit:focus, QPlainTextEdit:focus {
+    border: 1px solid #0078d4;
+}
+QTextEdit:read-only, QPlainTextEdit:read-only {
+    background-color: #f5f5f5;
+}</string>
+  </property>
+  <widget class="QWidget" name="centralwidget"/>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>800</width>
+     <height>36</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="menuModelos">
+    <property name="title">
+     <string>Modelos</string>
+    </property>
+    <addaction name="actionBasicos"/>
+    <addaction name="actionLangChain"/>
+    <addaction name="separator"/>
+    <addaction name="actionSalir"/>
+   </widget>
+   <addaction name="menuModelos"/>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+  <action name="actionSalir">
+   <property name="text">
+    <string>Salir</string>
+   </property>
+  </action>
+  <action name="actionBasicos">
+   <property name="text">
+    <string>Basicos</string>
+   </property>
+  </action>
+  <action name="actionLangChain">
+   <property name="text">
+    <string>LangChain</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

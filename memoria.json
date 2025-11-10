@@ -1,0 +1,28 @@
+{
+  "history": [
+    {
+      "type": "human",
+      "content": "Hola, soy Alejandro."
+    },
+    {
+      "type": "ai",
+      "content": "¡Hola, Alejandro! Es un placer conocerte. ¿En qué puedo ayudarte hoy?"
+    },
+    {
+      "type": "human",
+      "content": "¿Recuerdas cómo me llamo?"
+    },
+    {
+      "type": "ai",
+      "content": "Sí, recuerdo que te llamas **Alejandro**."
+    },
+    {
+      "type": "human",
+      "content": "¿Qué hablamos antes?"
+    },
+    {
+      "type": "ai",
+      "content": "Hasta ahora, hemos hablado de lo siguiente:\n\n1.  Te presentaste como **Alejandro**.\n2.  Te di la bienvenida y te pregunté en qué podía ayudarte.\n3.  Me preguntaste si recordaba tu nombre.\n4.  Confirmé que sí, recordaba que te llamas **Alejandro**.\n\nAsí que, principalmente, hemos estado estableciendo tu nombre y probando mi memoria."
+    }
+  ]
+}
